@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #4F9CF9;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00BFFF;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(79, 156, 249, 0.8), 0 0 40px rgba(79, 156, 249, 0.4);
+  }
+
+  .text-glow-soft {
+    text-shadow: 0 0 15px rgba(79, 156, 249, 0.5);
+  }
+
+  .glow-border {
+    box-shadow: 0 0 20px rgba(79, 156, 249, 0.4), inset 0 0 20px rgba(79, 156, 249, 0.05);
+  }
+
+  .beam-glow {
+    box-shadow: 0 0 20px rgba(79, 156, 249, 0.8), 0 0 60px rgba(79, 156, 249, 0.4), 0 0 100px rgba(79, 156, 249, 0.2);
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .radial-glow {
+    background: radial-gradient(ellipse at center, rgba(79, 156, 249, 0.15) 0%, transparent 70%);
+  }
+}
